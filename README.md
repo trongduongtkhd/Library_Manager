@@ -115,15 +115,4 @@ If you wish to contribute to the project:
 
 ---
 
-## **Contact**
-- **Author**: Do Trung Duc  
-  **Student ID**: 23020045  
-  **Email**: 23020045@vnu.edu.vn  
-- **Author**: Vu Hai Dang  
-  **Student ID**: 23020012  
-  **Email**: 23020012@vnu.edu.vn  
-- **Author**: Nguyen Trong Hieu  
-  **Student ID**: 23020069  
-  **Email**: 23020069@vnu.edu.vn   
-
 
